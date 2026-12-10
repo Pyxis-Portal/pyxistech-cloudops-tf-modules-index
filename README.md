@@ -61,6 +61,7 @@ Given a version number **MAJOR.MINOR.PATCH**, increment the:
 | Name | Private Repo | Public Repo | Value |
 |---|---|---|---|
 | AWS Lambda | git@github.com:Pyxis-Portal/infra-devops-tf-aws-lambda.git | N/A | 28 h |
+| AWS MWAA DR (Airflow 3) | git@github.com:Pyxis-Portal/pyxistech-cloudops-tf-aws-mwaa-af3-dr.git | N/A | 40 h |
 
 ---
 
